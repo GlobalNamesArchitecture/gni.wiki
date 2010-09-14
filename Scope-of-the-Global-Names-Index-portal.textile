@@ -10,6 +10,8 @@ h2. Scope
 
 At the Nomina II workshops in Woods Hole we proposed to develop a GNI prototype that would serve as a resource discovery index for the data resources associated with participating datasets (IPNI, ITIS, Tropicos, Index Fungorum, etc).  It was implied that we would do more than index resources associated with "names provides (those who serve information _about_ names).  We would index any resource that provided a resolve-able identifier and a textstring that represented an organism identifier.
 
+p(#big-red). I put these in for starters.  Add more and correct if I err (DPR)
+
 h3. Questions the GNI can answer:
 
 For a registered resource how many distinct taxon names do they serve?
