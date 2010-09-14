@@ -6,7 +6,7 @@ GNI harvests information using files published on the web using a customized tcs
 
    Requirements:
    # Create a file using the "schema":http://gni.globalnames.org/schema/gni_v_0_1.xsd 
-       and an example xml file: (http://gni.globalnames.org/schema/example_0_1.xml)
+       and an example "xml file":http://gni.globalnames.org/schema/example_0_1.xml
        Please pay attention to make following:
        a)  conversions of these characters in your data:
           & to &amp;amp;
