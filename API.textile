@@ -39,5 +39,10 @@ http://globalnames.org/name_strings.xml?search_term=animalia&per_page=3&page=21
 h5. invalid
 
 <pre>
+-  search string is too short:
 http://globalnames.org/name_strings.xml?search_term=a*&per_page=3&page=21
 </pre>
+
+h2. Name Details
+
+h4. Url:
