@@ -1,4 +1,4 @@
 h1. Global Names Index
 
-* [[General Help]]
+* [[Global Names Index Help]]
 * [[API]]
