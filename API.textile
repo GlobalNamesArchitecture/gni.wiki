@@ -1,20 +1,26 @@
 h2. Search for a name
 
-Url 
-bk. http://globalnames.org/name_strings.xml
+h4. Resource Uri: 
+
+bq. http://globalnames.org/name_strings.xml
 
 h4. Parameters:
 
-h5. search_term
+search_term
 
-name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
+bq. name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
 
-h5. per_page
+per_page
 
-number of items per one page (numbers larger than 1000 will be decreased to 1000)
+bq. number of items per one page (numbers larger than 1000 will be decreased to 1000)
 
-h6. page
+page
 
-page number you want to see. 
+bq. page number you want to see. 
 
 Search will return 'next_page' field if more data exist for the search
+
+h4. Examples
+<pre>
+http://globalnames.org/name_strings?search_term=ama*&per_page=3&page=21
+</pre>
