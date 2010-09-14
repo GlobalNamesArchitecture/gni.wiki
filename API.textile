@@ -3,7 +3,9 @@ h2. Search for a name
 h4. Resource Uri: 
 
 bq. http://globalnames.org/name_strings.xml (xml output)
+
 bq. http://globalnames.org/name_strings.json (json output)
+
 bq. http://globalnames.org/name_strings (html output)
 
 
