@@ -31,7 +31,7 @@ h2. USING DARWIN CORE STAR SCHEMA
 
 # Create a tab or comma-delimited file which contains fields important for GNI. The file has to use UTF-8 encoding. The file might have fields that are not necessary for GNI ingestion. GNI gets information which fields to harvest from a supplementary xml file. 
 # Create the supplementary xml file which explains which fields can be harvested by GNI. You can follow this "example":http://globalnames.org/schema/dwc_star/meta.xml
-# Please note, that it complex situations you can supply more than one CSV or tab-delimited file, but usually it is necessary.
+# Please note, that it complex situations you can supply more than one CSV or tab-delimited file, but usually it is necessary. Therefore more often than not only *core* part is needed in the supplementary xml file.
 # Create a zip archive with all of the created files and make the archive accessible on the web. 
 # Create an account at http://globalnames.org/signup
 # Create a new names repository at http://globalnames.org/data_sources/new
