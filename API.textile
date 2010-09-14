@@ -11,22 +11,22 @@ bq. http://globalnames.org/name_strings (html output)
 
 h4. Parameters:
 
-search_term
+h5. search_term
 
-bq. name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
+name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
 
 Notes: 
 
 * some search terms need to be url-escaped
 * searches with wildcards cannot be shorter than 3 characters
 
-per_page (default is 30)
+h5. per_page (default is 30)
 
-bq. number of items per one page (numbers larger than 1000 will be decreased to 1000)
+number of items per one page (numbers larger than 1000 will be decreased to 1000)
 
-page (default is 1)
+h5. page (default is 1)
 
-bq. page number you want to see. 
+page number you want to see. 
 
 Search will return 'next_page' field if more data exist for the search
 
