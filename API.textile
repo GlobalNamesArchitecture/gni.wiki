@@ -61,15 +61,15 @@ bq. http://globalnames.org/name_strings/{id}
 
 h4. Parameters:
 
-p{color:grey}. all_records
+p{color:grey}. all_records (takes 0 or 1, default is 0)
 
-returns all records from all repositories for the name string
+if all_records is 1, GNI returns all records from all repositories for the name string
 
 
 h4. Examples:
 
 <pre>
-http://globalnames.org/name_strings/1.xml
+http://globalnames.org/name_strings/1.xml?all_records=1
 http://globalnames.org/name_strings/1.json
 http://globalnames.org/name_strings/1
 </pre>
