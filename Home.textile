@@ -5,4 +5,3 @@ h1. Global Names Index
 * [[Rollout]]
 * "Scope":gni/scope-of-the-global-names-index-portal
 * [[Schema]]
-* This is new
