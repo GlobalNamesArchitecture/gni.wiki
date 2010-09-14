@@ -4,11 +4,17 @@ h4. Url
 http://globalnames.org/name_strings.xml
 
 h4. Parameters:
+
 h5. search_term
+
 name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
+
 h5. per_page
+
 number of items per one page (numbers larger than 1000 will be decreased to 1000)
+
 h6. page
+
 page number you want to see. 
 
 Search will return 'next_page' field if more data exist for the search
