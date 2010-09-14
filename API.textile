@@ -11,7 +11,7 @@ bq. http://globalnames.org/name_strings (html output)
 
 h4. Parameters:
 
-h5. search_term
+h5. search_term{color:blue}
 
 name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
 
