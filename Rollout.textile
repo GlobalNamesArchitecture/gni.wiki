@@ -1,8 +1,8 @@
-Rollout Objectives
+h2. Rollout Objectives
 
 We need to have a clear statement as to what the effect and benefits are of publicizing the GNI portal. The current web application doesn’t provide immediate and intuitive utility as it stands. A demonstration may require, for example, a partner such as ITIS demonstrating the ability to easily discover, and link to, related resources via the index. Let’s put these here as clear statements and refine/expand them.
 
-h3.Demonstration of Utility
+h3. Demonstration of Utility
 
 Use Case #1 – The GNI is a resource publicization system where publishers can publish links to their content tied to a taxon name. One use therefore is for the publishers of one resource to identify content in a second resource based on the same taxon being referenced in both resources. An example use cited at the Woods Hole meeting is the Bishop Museum Catalogue of Fishes, an image database, using the GNI to access Catalogue of Life links for all fish species. A second example would be ITIS using the GNI to provide links to GenBank for taxa with nucleotide entries.
 
@@ -10,7 +10,7 @@ Use Case #2 – Similar to use case 1 were GBIF and EoL use the GNI to access li
 
 Use Case #3 – The uBio LinkIT tool is refined to utilize access the GNI index via the web service interface. It is used to provide dynamic links to ITIS, the IUCN RedList Species pages and Tropicos within published online Flora such as the Flora of China.
 
-Demonstration of Function
+h3. Demonstration of Function
 
 We could integrate taxonomic name services with the GNI to provide expanded access to the publicized links within the index. Application of different components of reconciliation could be demonstrated as “before and after” exercises where the application of orthographic de-aliasing, nomenclatural and taxonomic synonymy, and the use of vernacular names could be quantified and shown.
 
@@ -19,3 +19,8 @@ Use Case #4 – Lexical Mapping of the GNI index via TaxaMatch or another lexica
 Use Case #5 – Access to a nomenclator like IPNI which provides over 200,000 basionym mappings or Index Fungorum that provides a majority of fungal species combinations tied to the basionym enable nomenclatural synonymy to be employed across the GNI index and the additive effective measured. In this case I would imagine an external client application that calls both a name service and the GNI via the API. The source for these nomenclatural assertions would be from an external name service.
 
 Use Case #5 – Similar but with additional synonymic expansion for taxonomic synonymy and perhaps an additive example that utilizes all of these reconciled synonym classes.
+
+h3. Demonstrate Integration
+
+Applying the metromap metaphor, we could illustrate a workflow that shows a data publisher registering a data resource using the IPT to serve, for example, the IUCN Redlist, containing a complete synonymized hierarchical checklist with threat status information, etc.  Those data are registered and published.  We could then initiate a series of accesses to the registry and IPT instance that engage not only the GNI portal but also the EoL, GBIF or other portals as well.   Imagine following these threads from that publication instance to an open full text document (Flora of China) that when refreshed with the LinkIT tool suddenly highlights every red-listed species.  Note that this also provides a link to the EoL Page.  You go there and where, a moment ago, there was no threat status information, it is now there.  Then you go to the uBioRSS application and select the RedList from the list of available classifications.  It integrates the data and suddenly you are viewing the most recent conservation journal articles on red-listed plants.
+
