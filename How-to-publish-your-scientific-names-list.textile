@@ -1,0 +1,32 @@
+WAYS TO ENTER INFORMATION
+
+1 USING A TCS SCHEMA FILE
+
+GNI harvests information using files published on the web using a customized tcs schema. GNI downloads the file and enters information into the database. Such process happens on a regular basis with the interval set by the owner of the file. You dont have to worry about supplying intermediate changes to GNI. By periodically updating the tcs file you ensure your data will be harvested by GNI.
+
+   Requirements:
+
+   1. Create a file using the schema (http://globalnames.org/schema/gni_v_0_1.xsd) and an example xml file: (http://globalnames.org/schema/example_0_1.xml)
+
+   2. Publish file on your webserver
+
+   3. Create an account at http://globalnames.org/signup
+
+   4. Create a new names repository at http://globalnames.org/data_sources/new
+
+   5. Enter title you want this repository be known to the world, and url to the tcs file you created.
+
+When you save the new repository you can harvest your own data on the repository page.
+
+
+2 USING GBIF PORTAL
+
+GNI will be able to reharvest data already collected by Global Biodiversity Information Facility. In this case doing through normal process of submitting data to GBIF is all you have to do.
+
+3. USING GBIF Integrated Publishing Toolkit (IPT) (Coming soon)
+
+GBIF is actively developing a tool which will allow to publish biodiversity data kept in a variety file formats. The tool will have GNI extention which will create TCS file for you automatically in the process of publishing your data.
+
+4. BY GIVING A FILE TO GBIF OR EOL FOR MANUAL PROCESSING
+
+In the beginning we will accept files in UTF-8 encoding in different formats and transform them into a tcs file.
