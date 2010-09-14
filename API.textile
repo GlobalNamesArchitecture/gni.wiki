@@ -13,7 +13,25 @@ h4. Parameters:
 
 p{color:grey}. search_term
 
-name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
+name pattern you want to search for
+
+search term may include following options:
+
+Examples:    “Parus major”    “gen:Parus sp:major”    “can:Parus maj*”    “gen:Parus yr:1822”    “au:Lang* yr:1888”
+
+table{border:1px solid black}.
+|Modifier|Meaning|Explanation|Examples|
+|*|wild card|Search by part of a word|planta*|
+|ns:|name string|Search for literal string from its beginning (other modifiers will be ignored)|ns:parus maj*|
+|can:|canonical form|Search name without authors (other modifiers will be ignored)|can:parus major|
+|uni:|uninomial|Search for higher taxa|uni:parus|
+|gen:|genus|Search by genus epithet of species name|gen:parus|
+|sp:|species|Search by species epithet|sp:major|
+|ssp:|subspecies|Search by infraspecies epithet|ssp:major|
+|au:|author|Search by author word|au:Shipunov|
+|yr:|year|Search by year|yr:2005|
+
+Note: can, uni, gen, sp, ssp, au, yr work only for parsed names 
 
 Notes: 
 
