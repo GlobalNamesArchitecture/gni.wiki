@@ -22,5 +22,5 @@ Search will return 'next_page' field if more data exist for the search
 
 h4. Examples
 <pre>
-http://globalnames.org/name_strings?search_term=ama*&per_page=3&page=21
+http://globalnames.org/name_strings.xml?search_term=ama*&per_page=3&page=21
 </pre>
