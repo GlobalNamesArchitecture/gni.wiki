@@ -2,11 +2,11 @@ h2. Search for a name
 
 h4. Resource Uri: 
 
-bq. http://globalnames.org/name_strings.xml (xml output)
+bq. http://gni.globalnames.org/name_strings.xml (xml output)
 
-bq. http://globalnames.org/name_strings.json (json output)
+bq. http://gni.globalnames.org/name_strings.json (json output)
 
-bq. http://globalnames.org/name_strings (html output)
+bq. http://gni.globalnames.org/name_strings (html output)
 
 
 h4. Parameters:
@@ -58,29 +58,29 @@ h4. Examples
 h5. valid
 
 <pre>
-http://globalnames.org/name_strings.xml?search_term=ani*
-http://globalnames.org/name_strings.json?search_term=ani*
-http://globalnames.org/name_strings.xml?search_term=ani%25
-http://globalnames.org/name_strings.xml?search_term=ama*&per_page=3&page=21
-http://globalnames.org/name_strings.xml?search_term=animalia&per_page=3&page=21
+http://gni.globalnames.org/name_strings.xml?search_term=ani*
+http://gni.globalnames.org/name_strings.json?search_term=ani*
+http://gni.globalnames.org/name_strings.xml?search_term=ani%25
+http://gni.globalnames.org/name_strings.xml?search_term=ama*&per_page=3&page=21
+http://gni.globalnames.org/name_strings.xml?search_term=animalia&per_page=3&page=21
 </pre>
 
 h5. invalid
 
 <pre>
 -  search string is too short:
-http://globalnames.org/name_strings.xml?search_term=a*&per_page=3&page=21
+http://gni.globalnames.org/name_strings.xml?search_term=a*&per_page=3&page=21
 </pre>
 
 h2. Name Details
 
 h4. Resource Uri:
 
-bq. http://globalnames.org/name_strings/{id}.xml
+bq. http://gni.globalnames.org/name_strings/{id}.xml
 
-bq. http://globalnames.org/name_strings/{id}.json
+bq. http://gni.globalnames.org/name_strings/{id}.json
 
-bq. http://globalnames.org/name_strings/{id}
+bq. http://gni.globalnames.org/name_strings/{id}
 
 h4. Parameters:
 
@@ -95,18 +95,18 @@ For jsonp callback function
 h4. Examples:
 
 <pre>
-http://globalnames.org/name_strings/1.xml?all_records=1
-http://globalnames.org/name_strings/1.json
-http://globalnames.org/name_strings/1
+http://gni.globalnames.org/name_strings/1.xml?all_records=1
+http://gni.globalnames.org/name_strings/1.json
+http://gni.globalnames.org/name_strings/1
 </pre>
 
 h2. Parsing Scientific Names
 
 h4. Resource Uri:
 
-bq. http://globalnames.org/parsers.xml
+bq. http://gni.globalnames.org/parsers.xml
 
-bq. http://globalnames.org/parsers.json
+bq. http://gni.globalnames.org/parsers.json
 
 
 h4. Parameters:
@@ -120,6 +120,6 @@ For jsonp callback function
 h4. Examples
 
 <pre>
-http://globalnames.org/parsers.xml?names=Plantago+minor;Homo+sapiens
-http://globalnames.org/parsers.json?names=Plantago+minor;Homo+sapiens&callback=displayNames
+http://gni.globalnames.org/parsers.xml?names=Plantago+minor;Homo+sapiens
+http://gni.globalnames.org/parsers.json?names=Plantago+minor;Homo+sapiens&callback=displayNames
 </pre>
