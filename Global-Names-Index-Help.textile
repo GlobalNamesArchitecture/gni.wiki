@@ -5,7 +5,9 @@ GNI was developed because of the central importance of the names of organisms in
 Many initiatives world-wide have been compiling and validating scientific names.  They sit at the core of the management of information in most biodiversity web-sites and web-accessible databases.   GNI is a response to foster the dynamic interactions among these initiatives.  GNI itself is a fairly simple list of names, with reference to who holds the names, and links back to the sources of the names.   It is the first module of GNA.  New modules that appear will add nomenclatural authority and information to some of the names.  Other services might, for example, return the correct versions of names that are submitted. 
 
 This is an open source development, the codebase is "available":http://github.com/dimus/gni under the "MIT license":http://www.opensource.org/licenses/mit-license.php, and the content is regarded as being in the public domain.
-[[How to publish your checklist]]
-[[API]]
+
+[[How to publish your scientific names list]]
+
+[[How to access data by a script using API]]
 
 [[Acknowledgments]]
