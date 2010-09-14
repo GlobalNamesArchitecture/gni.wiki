@@ -11,7 +11,7 @@ bq. http://globalnames.org/name_strings (html output)
 
 h4. Parameters:
 
-p{color:blue}. search_term
+p{color:grey}. search_term
 
 name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
 
@@ -20,11 +20,11 @@ Notes:
 * some search terms need to be url-escaped
 * searches with wildcards cannot be shorter than 3 characters
 
-p{color:blue}. per_page (default is 30)
+p{color:grey}. per_page (default is 30)
 
 number of items per one page (numbers larger than 1000 will be decreased to 1000)
 
-p{color:blue}. page (default is 1)
+p{color:grey}. page (default is 1)
 
 page number you want to see. 
 
@@ -52,3 +52,17 @@ http://globalnames.org/name_strings.xml?search_term=a*&per_page=3&page=21
 h2. Name Details
 
 h4. Url:
+
+bq. http://globalnames.org/name_strings/{id}.xml
+
+bq. http://globalnames.org/name_strings/{id}.json
+
+bq. http://globalnames.org/name_strings/{id}
+
+h4. Examples:
+
+<pre>
+http://globalnames.org/name_strings/1.xml
+http://globalnames.org/name_strings/1.json
+http://globalnames.org/name_strings/1
+</pre>
