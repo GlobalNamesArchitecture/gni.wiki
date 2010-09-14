@@ -1,22 +1,22 @@
 h2. Nomina 2 Participants:
 
-* Bangalore Puri 
-* Blum Stan
-* Cryer Phil 
-* Guiry Mike
-* Kuipers Pier
-* Mozzherin Dmitry
-* Nicolson Nicky 
-* Patterson David
-* Pyle Rich 
-* Rees Tony
-* Remsen David
-* Richards Kevin 
-* Robertson Tim
-* Shipunov Alexey
-* Vanden Berghe Edward 
-* Vanhoorne Bart 
-* Vincent Robert 
+* Bangalore, Puri (ICTVdb)
+* Blum, Stan, (California Academy of Sciences)
+* Cryer, Phil  (Missouri Botanical Garden, Tropicos)
+* Guiry,  Mike  (AlgaeBase)
+* Kuipers,  Pier (AlgaeBase)
+* Mozzherin, Dmitry (EoL)
+* Nicolson, Nicky (Kew Botanical Gardens, IPNI)
+* Patterson, David (EoL)
+* Pyle, Rich (ZooBank, Bishop Museum)
+* Rees, Tony (CSIRO, OBIS)
+* Remsen, David (GBIF)
+* Richards, Kevin (Landcare Research)
+* Robertson, Tim (GBIF)
+* Shipuno,v Alexey (EoL)
+* Vanden Berghe, Edward (OBIS)
+* Vanhoorne, Bart (World Register of Marine Species)
+* Vincent, Robert (MycoBank)
 
 h2. Coordinators
 
@@ -25,9 +25,9 @@ h2. Coordinators
 
 h2. Developers
 
-* Dmitry Mozzherin
-* Patrick Leary
-* Kehan Harman
+* Dmitry Mozzherin (EoL)
+* Patrick Leary (EoL)
+* Kehan Harman (GBIF, NHM)
 
 h2. Logo Design
 
