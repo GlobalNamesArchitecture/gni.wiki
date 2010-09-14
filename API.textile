@@ -59,6 +59,13 @@ bq. http://globalnames.org/name_strings/{id}.json
 
 bq. http://globalnames.org/name_strings/{id}
 
+h4. Parameters:
+
+p{color:grey}. all_records
+
+returns all records from all repositories for the name string
+
+
 h4. Examples:
 
 <pre>
