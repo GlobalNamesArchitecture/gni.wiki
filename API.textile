@@ -10,11 +10,13 @@ search_term
 
 bq. name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
 
-per_page
+Note: some search terms need to be url-escaped
+
+per_page (default is 30)
 
 bq. number of items per one page (numbers larger than 1000 will be decreased to 1000)
 
-page
+page (default is 1)
 
 bq. page number you want to see. 
 
