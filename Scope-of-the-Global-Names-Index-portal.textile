@@ -1,5 +1,11 @@
-The current GNI web application functions as an access point for “GNI indexes.”  This is a very simple file format that provides a name, as used in an arbitrary unit of content (e.g., a publication title, a gene sequence, a species page entry, a taxonomic data record), and a link (URL).    The prototype developed between EoL and GBIF has the following features:
+h2.  Physical Components of the GNI portal
+
+The current GNI web application functions as an access point for “GNI indexes.”  This is a simple file format that provides a name, as used in an arbitrary unit of content (e.g., a publication title, a gene sequence, a species page entry, a taxonomic data record), and a link (URL).    The prototype developed between EoL and GBIF has the following components:
 # A data registry that allows a user to authenticate and register one or more resources.  The registry includes a field for identifying the location of a metadata record that defines the resource.
 # A metadata profile for describing the resource that includes a field for identifying the location of a dataset formatted to the GNI schema.  A minimal metadata profile was created as GBIF was in the process of defining a more robust profile that will be supported.
 # A harvesting method that accesses the dataset and parses it into an internal GNI database based on a provided schedule.
 # A web interface that allows resources to be identified and both resource metadata and data to be searched, browsed, and viewed.
+
+h2. Scope
+
+At the Nomina II workshops in Woods Hole we proposed to develop a GNI prototype that would serve as a resource discovery index for the data resources associated with participating datasets (IPNI, ITIS, Tropicos, Index Fungorum, etc).  It was implied that we would do more than index resources associated with "names provides (those who serve information _about_ names).  We would index any resource that provided a resolve-able identifier and a textstring that represented an organism identifier.
