@@ -25,8 +25,9 @@ h2. Coordinators
 
 h2. Developers
 
-* Dmitry Mozzherin (EoL)
-* Patrick Leary (EoL)
+* Dmitry Mozzherin (EOL)
+* Patrick Leary (EOL)
+* Anna Shipunova (EOL)
 * Kehan Harman (GBIF, NHM)
 
 h2. Logo Design
