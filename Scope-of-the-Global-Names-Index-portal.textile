@@ -26,8 +26,10 @@ Given a taxon name, list all records that are linked to that name.
 
 Given a taxon name, list all resources that have records that are linked to that name.
 
-h3. Questions that the GNI alone cannot answer:
+h3. Questions that the current GNI alone cannot answer:
 
 Given a higher taxonomic group (e.g., Aves) show all resources that contain records that are linked to names that are members of that group.
 
 Given a taxon name, find all records that are tied to that name or to different synonym classes related to that name.
+
+Which names in the index are authoritative or verified?
