@@ -51,7 +51,7 @@ http://globalnames.org/name_strings.xml?search_term=a*&per_page=3&page=21
 
 h2. Name Details
 
-h4. Url:
+h4. Resource Uri:
 
 bq. http://globalnames.org/name_strings/{id}.xml
 
