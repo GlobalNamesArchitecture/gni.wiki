@@ -1,0 +1,28 @@
+h2. Nomina Participants:
+
+* Dave Remsen
+* Paul Kirk
+* Richard Pile
+* Dave (Paddy) Patterson
+
+....
+
+h2. Coordinators
+
+* Dave Remsen
+* Dave (Paddy) Patterson
+
+h2. Developers
+
+* Dmitry Mozzherin
+* Patrick Leary
+* Kehan Harman
+
+h2. Logo Design
+
+* Danielle Greco
+
+h2. Web Design
+
+* Danielle Greco
+* Dmitry Mozzherin
