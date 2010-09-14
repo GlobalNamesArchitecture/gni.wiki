@@ -7,3 +7,5 @@ Many initiatives world-wide have been compiling and validating scientific names.
 This is an open development, the codebase is available at ******, and the content is regarded as being in the public domain.
 
 [[API]]
+
+[[Acknowledgments]]
