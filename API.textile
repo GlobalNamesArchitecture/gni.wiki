@@ -11,7 +11,7 @@ bq. http://globalnames.org/name_strings (html output)
 
 h4. Parameters:
 
-h5. search_term{color:blue}
+p{color:blue}. search_term
 
 name pattern you want to search for, usually you want to include '*' (whildcard character) at the end of the search
 
@@ -20,11 +20,11 @@ Notes:
 * some search terms need to be url-escaped
 * searches with wildcards cannot be shorter than 3 characters
 
-h5. per_page (default is 30)
+p{color:blue}. per_page (default is 30)
 
 number of items per one page (numbers larger than 1000 will be decreased to 1000)
 
-h5. page (default is 1)
+p{color:blue}. page (default is 1)
 
 page number you want to see. 
 
