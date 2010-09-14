@@ -3,6 +3,6 @@ h1. Global Names Index
 * [[Global Names Index Help]]
 * [[API]]
 * [[Rollout]]
-* "Scope":scope-of-the-global-names-index-portal
+* "Scope":gni/scope-of-the-global-names-index-portal
 * [[Schema]]
 * This is new
