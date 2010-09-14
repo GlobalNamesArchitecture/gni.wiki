@@ -1,3 +1,6 @@
-Dima  Could you insert a graphic of the daabase schema and perhaps a sample of the various input formats?
+h3. Database Schema
+
+!http://www.gliffy.com/pubdoc/1437591/M.jpg!
+
 
 Also we can detail here the GNI Extension to the Integrated Publishing Toolkit
