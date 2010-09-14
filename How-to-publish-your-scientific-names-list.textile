@@ -20,9 +20,9 @@ When you save the new repository you can harvest your own data on the repository
 
 GNI will be able to reharvest data already collected by Global Biodiversity Information Facility. In this case doing through normal process of submitting data to GBIF is all you have to do.
 
-3. USING GBIF Integrated Publishing Toolkit (IPT) (Coming soon)
+3. USING GBIF Integrated Publishing Toolkit ("IPT":http://ipt.gbif.org) (Coming soon)
 
-GBIF is actively developing a tool which will allow to publish biodiversity data kept in a variety file formats. The tool will have GNI extention which will create TCS file for you automatically in the process of publishing your data.
+GBIF is actively developing a tool (Release Candidate 1 due 1 April 2009) which will allow to publish biodiversity data kept in a variety file formats. The tool will have GNI extention which will create a TCS file for you automatically in the process of publishing your data.
 
 4. BY GIVING A FILE TO GBIF OR EOL FOR MANUAL PROCESSING
 
