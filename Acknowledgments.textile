@@ -1,11 +1,22 @@
-h2. Nomina Participants:
+h2. Nomina 2 Participants:
 
-* Dave Remsen
-* Paul Kirk
-* Richard Pile
-* Dave (Paddy) Patterson
-
-....
+* Bangalore Puri 
+* Blum Stan
+* Cryer Phil 
+* Guiry Mike
+* Kuipers Pier
+* Mozzherin Dmitry
+* Nicolson Nicky 
+* Patterson David
+* Pyle Rich 
+* Rees Tony
+* Remsen David
+* Richards Kevin 
+* Robertson Tim
+* Shipunov Alexey
+* Vanden Berghe Edward 
+* Vanhoorne Bart 
+* Vincent Robert 
 
 h2. Coordinators
 
