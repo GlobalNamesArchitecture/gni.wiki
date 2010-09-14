@@ -8,9 +8,14 @@ GNI harvests information using files published on the web using a customized tcs
    1. Create a file using the schema (http://globalnames.org/schema/gni_v_0_1.xsd) 
        and an example xml file: (http://globalnames.org/schema/example_0_1.xml)
        Please pay attention to make following:
-       *  conversions of these characters in your data:
-          & -> &amp;
-       *  end of the lines contain LF (Line Feed) Character often designated as \n in code. 
+       a)  conversions of these characters in your data:
+          & to &amp;
+          < to &lt;
+          > to &gt;
+          ' to &apos;
+          " to &quot;
+
+       b)  end of the lines contain LF (Line Feed) Character often designated as \n in code. 
           (Mac format has CR (Carriage Return) character instead often designated \r in code)
    2. Publish file on your webserver
    3. Create an account at http://globalnames.org/signup
