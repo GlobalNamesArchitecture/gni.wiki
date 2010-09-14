@@ -10,7 +10,8 @@ GNI harvests information using files published on the web using a customized tcs
    2. Publish file on your webserver
    3. Create an account at http://globalnames.org/signup
    4. Create a new names repository at http://globalnames.org/data_sources/new
-   5. Enter title you want this repository be known to the world, and url to the tcs file you created.
+   5. Enter title you want this repository be known to the world, 
+       and url to the tcs file you created.
 
 When you save the new repository you can harvest your own data on the repository page.
 
