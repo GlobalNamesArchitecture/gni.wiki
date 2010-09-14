@@ -1,6 +1,6 @@
 h3. Database Schema
 
-Schema:http://www.gliffy.com/pubdoc/1437591
+"Schema":http://www.gliffy.com/pubdoc/1437591
 
 
 Also we can detail here the GNI Extension to the Integrated Publishing Toolkit
