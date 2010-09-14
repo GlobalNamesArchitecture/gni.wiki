@@ -8,6 +8,6 @@ This is an open source development, the codebase is "available":http://github.co
 
 [[How to publish your scientific names list]]
 
-[[How to access data by a script using API]]
+How to access data by a script using [[API]]
 
 [[Acknowledgments]]
