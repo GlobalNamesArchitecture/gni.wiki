@@ -3,5 +3,5 @@ h1. Global Names Index
 * [[Global Names Index Help]]
 * [[API]]
 * [[Rollout]]
-* [[Scope]]
+* "Scope":Scope of the Global Names Index portal
 * [[Schema]]
