@@ -5,7 +5,8 @@ WAYS TO ENTER INFORMATION
 GNI harvests information using files published on the web using a customized tcs schema. GNI downloads the file and enters information into the database. Such process happens on a regular basis with the interval set by the owner of the file. You dont have to worry about supplying intermediate changes to GNI. By periodically updating the tcs file you ensure your data will be harvested by GNI.
 
    Requirements:
-   1. Create a file using the schema (http://globalnames.org/schema/gni_v_0_1.xsd) and an example xml file: (http://globalnames.org/schema/example_0_1.xml)
+   1. Create a file using the schema (http://globalnames.org/schema/gni_v_0_1.xsd) 
+       and an example xml file: (http://globalnames.org/schema/example_0_1.xml)
    2. Publish file on your webserver
    3. Create an account at http://globalnames.org/signup
    4. Create a new names repository at http://globalnames.org/data_sources/new
