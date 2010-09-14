@@ -24,3 +24,32 @@ h4. Examples
 <pre>
 http://globalnames.org/name_strings.xml?search_term=ama*&per_page=3&page=21
 </pre>
+
+Would return:
+<pre>
+<?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <name_strings type="array">
+    <name_string>
+      <id type="integer">882063976</id>
+      <name>Amaeana occidentalis</name>
+    </name_string>
+    <name_string>
+      <id type="integer">882063975</id>
+
+      <name>Amaeana trilobata (Sars)</name>
+    </name_string>
+    <name_string>
+      <id type="integer">882165330</id>
+      <name>Amage adspersa (Grube, 1863)</name>
+    </name_string>
+  </name_strings>
+
+  <next_page>http://localhost:3000/name_strings?format=xml&amp;page=5&amp;per_page=3&amp;search_term=ama%25</next_page>
+  <page_number>4</page_number>
+  <name_strings_total type="integer">619</name_strings_total>
+  <total_pages type="integer">207</total_pages>
+  <per_page type="integer">3</per_page>
+
+</hash>
+</pre>
