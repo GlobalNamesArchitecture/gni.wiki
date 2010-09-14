@@ -5,7 +5,7 @@ h2. USING A TCS SCHEMA FILE
 GNI harvests information using files published on the web using a customized tcs schema. GNI downloads the file and enters information into the database. Such process happens on a regular basis with the interval set by the owner of the file. You dont have to worry about supplying intermediate changes to GNI. By periodically updating the tcs file you ensure your data will be harvested by GNI.
 
    Requirements:
-   # Create a file using the schema (http://gni.globalnames.org/schema/gni_v_0_1.xsd) 
+   # Create a file using the "schema":http://gni.globalnames.org/schema/gni_v_0_1.xsd 
        and an example xml file: (http://gni.globalnames.org/schema/example_0_1.xml)
        Please pay attention to make following:
        a)  conversions of these characters in your data:
