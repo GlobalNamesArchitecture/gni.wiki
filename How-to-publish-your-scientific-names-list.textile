@@ -15,7 +15,7 @@ GNI harvests information using files published on the web using a customized tcs
           ' to &apos;
           " to &quot;
        b)  end of the lines contain LF character (Line Feed) often designated as \n in code. 
-          (Mac format has CR (Carriage Return) character instead often designated \r in code)
+          (Mac programs often use CR character (Carriage Return) often designated as \r in code)
    2. Publish file on your webserver
    3. Create an account at http://globalnames.org/signup
    4. Create a new names repository at http://globalnames.org/data_sources/new
