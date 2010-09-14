@@ -36,6 +36,7 @@ h5. valid
 
 <pre>
 http://globalnames.org/name_strings.xml?search_term=ani*
+http://globalnames.org/name_strings.json?search_term=ani*
 http://globalnames.org/name_strings.xml?search_term=ani%25
 http://globalnames.org/name_strings.xml?search_term=ama*&per_page=3&page=21
 http://globalnames.org/name_strings.xml?search_term=animalia&per_page=3&page=21
