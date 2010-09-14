@@ -9,11 +9,11 @@ GNI harvests information using files published on the web using a customized tcs
        and an example xml file: (http://globalnames.org/schema/example_0_1.xml)
        Please pay attention to make following:
        a)  conversions of these characters in your data:
-          & to &amp;
-          < to &lt;
-          > to &gt;
-          ' to &apos;
-          " to &quot;
+          & to &amp;amp;
+          < to &amp;lt;
+          > to &amp;gt;
+          ' to &amp;apos;
+          " to &amp;quot;
        b)  end of the lines contain LF character (Line Feed) often designated 
             as \n in code. Mac programs often use CR character (Carriage Return) often
             designated as \r in code.
