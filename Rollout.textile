@@ -2,7 +2,7 @@ Rollout Objectives
 
 We need to have a clear statement as to what the effect and benefits are of publicizing the GNI portal. The current web application doesn’t provide immediate and intuitive utility as it stands. A demonstration may require, for example, a partner such as ITIS demonstrating the ability to easily discover, and link to, related resources via the index. Let’s put these here as clear statements and refine/expand them.
 
-Demonstration of Utility
+h3.Demonstration of Utility
 
 Use Case #1 – The GNI is a resource publicization system where publishers can publish links to their content tied to a taxon name. One use therefore is for the publishers of one resource to identify content in a second resource based on the same taxon being referenced in both resources. An example use cited at the Woods Hole meeting is the Bishop Museum Catalogue of Fishes, an image database, using the GNI to access Catalogue of Life links for all fish species. A second example would be ITIS using the GNI to provide links to GenBank for taxa with nucleotide entries.
 
