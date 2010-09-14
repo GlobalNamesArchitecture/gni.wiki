@@ -1,4 +1,4 @@
-The Global Names Index is the first component of a semantic evironment for biology called the Global Names Architecture GNA).  GNI has been developed by the "Global Biodiversity Information Facility":http://gbif.org and the "Encyclopedia of Life":http://www.eol.org.  It has benefited from the ideas of an array of gifted and enthusiastic individuals who contributed through the Nomina workshops that they attended.
+The Global Names Index is the first component of a semantic evironment for biology called the Global Names Architecture GNA).  GNI has been developed by the "Global Biodiversity Information Facility":http://gbif.org and the "Encyclopedia of Life":http://www.eol.org.  It has benefited from the ideas of an array of gifted and enthusiastic individuals:Partners who contributed through the Nomina workshops that they attended.
 
 GNI was developed because of the central importance of the names of organisms in the management of data about organisms.    The primary users of this site are not people, but other machines, so please don't complain because the site is boring.
 
