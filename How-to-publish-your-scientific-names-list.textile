@@ -14,8 +14,7 @@ GNI harvests information using files published on the web using a customized tcs
           > to &gt;
           ' to &apos;
           " to &quot;
-
-       b)  end of the lines contain LF (Line Feed) Character often designated as \n in code. 
+       b)  end of the lines contain LF character (Line Feed) often designated as \n in code. 
           (Mac format has CR (Carriage Return) character instead often designated \r in code)
    2. Publish file on your webserver
    3. Create an account at http://globalnames.org/signup
