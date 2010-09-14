@@ -1,0 +1,1 @@
+Dima  Could you insert a graphic of the daabase schema and perhaps a sample of the various input formats?
