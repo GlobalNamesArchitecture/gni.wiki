@@ -30,6 +30,11 @@ page number you want to see.
 
 Search will return 'next_page' field if more data exist for the search
 
+p{color:grey}. callback (optional, takes a string)
+
+For jsonp callback function
+
+
 h4. Examples
 
 h5. valid
@@ -65,6 +70,9 @@ p{color:grey}. all_records (takes 0 or 1, default is 0)
 
 if all_records is 1, GNI returns all records from all repositories for the name string
 
+p{color:grey}. callback (optional, takes a string)
+
+For jsonp callback function
 
 h4. Examples:
 
@@ -72,4 +80,28 @@ h4. Examples:
 http://globalnames.org/name_strings/1.xml?all_records=1
 http://globalnames.org/name_strings/1.json
 http://globalnames.org/name_strings/1
+</pre>
+
+h2. Parsing Scientific Names
+
+h4. Resource Uri:
+
+bq. http://globalnames.org/parsers.xml
+
+bq. http://globalnames.org/parsers.json
+
+
+h4. Parameters:
+
+p{color:grey}. names (scientific names separated by semicolon)
+
+p{color:grey}. callback (optional, takes a string)
+
+For jsonp callback function
+
+h4. Examples
+
+<pre>
+http://globalnames.org/parsers.xml?names=Plantago+minor;Homo+sapiens
+http://globalnames.org/parsers.json?names=Plantago+minor;Homo+sapiens&callback=displayNames
 </pre>
