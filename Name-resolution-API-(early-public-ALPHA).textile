@@ -28,7 +28,12 @@ bq. http://resolver.globalnames.org/data_sources.json (json output)
 
 bq. http://resolver.globalnames.org/data_sources (html output)
 
+h4. Data Sources query Example
 
+<pre>
+http://resolver.globalnames.org/data_sources.xml
+http://resolver.globalnames.org/data_sources.xml
+</pre>
 
 h3. Name Resolver Resource URL:
 
@@ -38,5 +43,11 @@ bq. http://resolver.globalnames.org/name_resolvers.json (json output)
 
 bq. http://resolver.globalnames.org/name_resolvers (html output)
 
+h3. Parameters for Name Resolver Resource:
 
+Name resolver can be accessed in 3 different ways -- using GET request, using POST request, or by uploading a file through multipart POST request.
+
+p{color:grey}. names (only for GET requests)
+
+takes a pipe-delimited list of name strings like: "Parus parus|Betula|Ursus arctos"
 
