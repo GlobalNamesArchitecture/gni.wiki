@@ -1,6 +1,4 @@
-h2. Reconciliation of Name Strings
-
-h2. This API is an **early ALPHA** release. We do not guarantee it's stability or performance. It might crash or go off-line for several hours. Use the resolver API at your own risk and submit problems at it's issue tracker. Resource URLs might get deprecated when API approaches stable release.
+h2. This API is in an **early ALPHA** stage. We do not guarantee it's stability or performance. It might crash or go off-line for several hours without notice. Use the resolver API at your own risk and submit problems at it's issue tracker. Resource URLs might get deprecated when API approaches stable release.
 
 h3. Purpose
 
@@ -37,4 +35,6 @@ bq. http://resolver.globalnames.org/name_resolvers.xml (xml output)
 bq. http://resolver.globalnames.org/name_resolvers.json (json output)
 
 bq. http://resolver.globalnames.org/name_resolvers (html output)
+
+
 
