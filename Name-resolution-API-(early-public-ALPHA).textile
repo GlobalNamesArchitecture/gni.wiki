@@ -1,4 +1,4 @@
-h2. This API is in an **early ALPHA** stage. We do not guarantee it's stability or performance. It might crash or go off-line for several hours without notice. Use the resolver API at your own risk and submit problems at it's issue tracker. Resource URLs might get deprecated when API approaches stable release.
+h2. This API is in an **early ALPHA** stage. We do not guarantee it's stability or performance. It might crash or go off-line for several hours without notice. Use the resolver API at your own risk and submit problems at it's "issue tracker":https://github.com/GlobalNamesArchitecture/gni/issues?milestone=1&state=open. Some resource URLs or their parameters might get deprecated when API approaches a stable release.
 
 h3. Purpose
 
@@ -27,6 +27,8 @@ bq. http://resolver.globalnames.org/data_sources.xml (xml output)
 bq. http://resolver.globalnames.org/data_sources.json (json output)
 
 bq. http://resolver.globalnames.org/data_sources (html output)
+
+
 
 h3. Name Resolver Resource URL:
 
