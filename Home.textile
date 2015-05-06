@@ -1,3 +1,0 @@
-This is a forked repository. Have a look at
-        "dimus's gni wiki":/dimus/gni
-        for more information.
